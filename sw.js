@@ -2,8 +2,8 @@
 // La page est cherchée sur le réseau d'abord (pour recevoir les mises à jour),
 // avec la copie en cache si le réseau ne répond pas (salle sans signal).
 // Les données d'entraînement ne passent jamais par ici : elles restent dans le téléphone.
-const CACHE = 'grizz-v6';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
+const CACHE = 'grizz-v8';
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png', './bear.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
